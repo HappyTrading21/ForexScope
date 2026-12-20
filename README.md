@@ -1,10 +1,10 @@
 # ForexScope
 
-**Mehmet · Aktüerya Bilimleri**
+**Mehmet Mutlu · Aktüerya Bilimleri**
 
 Bir göstergenin yönü sık sık doğru tahmin etmesi, işlem maliyetlerinden sonra kazanç sağlamaya yeter mi? ForexScope, 2021–2025 döneminde sekiz döviz çifti ve dört emtiadaki 43 teknik kuralı bu soruyla inceliyor.
 
-[Sunumu aç](ForexScope_Sunum.pdf) · [Raporu oku](ForexScope_Rapor.pdf) · [Python defterini incele](ForexScope.ipynb) · [Karşılaştırmaları indir](sonuclar.csv)
+[Web uygulamasını aç](https://forexscope-mehmet.linenokapi256.chatgpt.site) · [Sunumu aç](ForexScope_Sunum.pdf) · [Raporu oku](ForexScope_Rapor.pdf) · [Python defterini incele](ForexScope.ipynb) · [Karşılaştırmaları indir](sonuclar.csv)
 
 ## Uygulamayı çalıştırma
 
